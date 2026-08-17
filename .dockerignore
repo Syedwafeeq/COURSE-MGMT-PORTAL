@@ -1,0 +1,49 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# compiled output
+/dist
+/tmp
+/out-tsc
+/bower_components
+/coveragemap
+/.webpack
+/ssr-server
+temp
+/*.intent.ts
+/jasmine.css
+/jasmine-boot.js
+/karma.conf.js
+/protractor.conf.js
+/ e2e/
+/src/***/*.spec.ts
+/src/***/*.e2e-spec.ts
+# IDEs and editors
+.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings*
+*.sublime-workspace
+*.sublime-project
+
+# misc
+/.git/
+/.gitignore
+/.dockerignore
+/Dockerfile
+README.md
+LICENSE
+node_modules
+npm-debug.log
+yarn-error.log
+# Angular CLI
+angular.json
+karma.conf.js
+package-lock.json
+package.json
+tsconfig.*
+# Others
+.bashrc
+/ehthumbs.db
+/Desktop.ini
